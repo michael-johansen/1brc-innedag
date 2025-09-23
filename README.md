@@ -45,7 +45,7 @@ Download your preferred language:
 - [1 Billion Row Challenge - Kotlin 󱈙](https://github.com/michael-johansen/1brc-kotlin)
     - By myself
 
-Check that your project compiles and setup in your preferred 
+Check that your project compiles and setup in your preferred editor.
 
 Create the measurements. Will usually take about 1 to 5 minutes and create a sizable file:
 ```
@@ -72,7 +72,7 @@ Implementations must not rely on specifics of a given data set. Any valid statio
 
 #### Rules and limit addendum
 Do whatever you like for this workshop. But I would ignore these:
-- single source file limition
+- single source file limitation
 - use whatever library makes sense for your language.
 
 ### Tips
@@ -82,8 +82,8 @@ Do whatever you like for this workshop. But I would ignore these:
     - You *could* start optimizing many issues right now, but you want to identify where you can get the biggest gain. *No premature optimization*
     - Use a profiling tool(s), if available, to determine where the application spends it time. 
 3. Parallelize the tasks to better utilize _all available_ hardware: 🚌
-    - cpu usage (identify number of (virtual) cores and adapt number of worker threads)
-    - disk access (try to approach the disk read capacity)
+    - CPU usage (identify number of (virtual) cores and adapt number of worker threads)
+    - Disk access (try to approach the disk read capacity)
 4. Memory should probably not be a big issue for a ~13 GB file, but having multiple copies in memory at once might be problematic.
     - The OS nowadays are very good a handling *memory mapped files*
     - Do you actually need to keep everything in memory?
