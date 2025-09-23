@@ -80,7 +80,7 @@ Do whatever you like for this workshop. But I would ignore these:
     - This will *probably* be very slow (1.5 min on my laptop, best java solution ~1 sec)
 2. Identify the most important problem (singular), fix it, repeat until happy 🔍 
     - You *could* start optimizing many issues right now, but you want to identify where you can get the biggest gain. *No premature optimization*
-    - Use a profiling tool(s), if available, to determine where the application spends it time. 
+    - Use profiling tool(s), if available, to determine where the application spends it time. 
 3. Parallelize the tasks to better utilize _all available_ hardware: 🚌
     - CPU usage (identify number of (virtual) cores and adapt number of worker threads)
     - Disk access (try to approach the disk read capacity)
